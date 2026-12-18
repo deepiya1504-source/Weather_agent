@@ -1,0 +1,682 @@
+Delivered-To: deepiya1504@gmail.com
+Received: by 2002:a05:7022:62a1:b0:1b8:394d:e3e2 with SMTP id e33csp1560592dle;
+        Thu, 17 Dec 2026 23:32:46 -0800 (PST)
+X-Received: by 2002:a05:7300:324e:b0:38a:41c3:a969 with SMTP id 5a478bee46e88-38a84d8d5edmr1456655eec.19.1797579166474;
+        Thu, 17 Dec 2026 23:32:46 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1797579166; cv=none;
+        d=google.com; s=arc-20260327;
+        b=DNFQd/htNnB6uZv3hRHGTOYNcVUYsc8dNag5JjEiuTiOAZfMmTk5fn3iclZR7MWUHu
+         Akn1n30zOcUGr/a2ITWy55VB52VgGWlulrTQq3AG+ucCvRBRgODX++ixgtT/6uAg4hwj
+         XVGKwU3a9pTdX0gKmxnEOwIHf/JYL9yiXh1/pIycB4ilLVUn47Uk8DxTqxA4v4haA1BM
+         bb5RqKG1RFDoVy3vCEnSVRdaiASHo09N4ETAYlgcMa/12IDyHzM22DQGSMb3/NiO93v3
+         qtLGA84zicU5OlHduQnB7kkl0uXMBG80eUZOiMI2o47JxuxRBA+vODI/BlOaCp0+zE7L
+         Z/9A==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=date:mime-version:message-id:subject:to:from:dkim-signature;
+        bh=Vkv7pdpDL7N3mkGbHxaNs88sWEsyS1ut3dgVBSGfXsU=;
+        fh=o9vdeq6FY60QfK6xYec5ju69Q/0brkcJ8RKHs6a+87U=;
+        b=pbtO1Y/5aB9zgntYrzYYeSaKEBvS2cuCPRmEyx5GuaiywNe82P7JTIO0HWD7L3DyWR
+         E8Kll/ooecezAyfTlAhZvHBGBye+ruqkwH+k8D52OhIOghFlGhF1g7F4Tphd/b0wgPiO
+         CwOPUhea0NAnZBAIEaMXT5Gq4vaWTcfyOTpTwX9L4y7CZ188yM/cvhAnfwEdMqHccbwX
+         B3CHoH9mQXHlf2myAxmsymCUIetTxpy/qNZjWpB5HSZrPWtd6Zmjyinnfi15rTJU1Gsp
+         PXIZDT5jVvQ8SSR4PUjPKZJTKW0OnKyDzGV8aOLY9pAOgdsC0I7/o4J+QcJjF9r7mFtS
+         Hu2Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=YjcQZKUS;
+       spf=pass (google.com: domain of tmenagatmenaga0@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=tmenagatmenaga0@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <tmenagatmenaga0@gmail.com>
+Received: from mail-sor-f65.google.com (mail-sor-f65.google.com. [209.85.220.65])
+        by mx.google.com with SMTPS id 5a478bee46e88-38a436783c4sor2760687eec.7.2026.12.17.23.32.46
+        for <deepiya1504@gmail.com>
+        (Google Transport Security);
+        Thu, 17 Dec 2026 23:32:46 -0800 (PST)
+Received-SPF: pass (google.com: domain of tmenagatmenaga0@gmail.com designates 209.85.220.65 as permitted sender) client-ip=209.85.220.65;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=YjcQZKUS;
+       spf=pass (google.com: domain of tmenagatmenaga0@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=tmenagatmenaga0@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1797579166; x=1798183966; dara=google.com;
+        h=date:content-type:mime-version:message-id:subject:to:from:from:to
+         :cc:subject:date:message-id:reply-to:content-type;
+        bh=Vkv7pdpDL7N3mkGbHxaNs88sWEsyS1ut3dgVBSGfXsU=;
+        b=YjcQZKUS2WiaWcstVQCe19A3treBKFeI7NtWEsUGWPOfAJvbDbLHT9bR4INgsLRZVB
+         UygCCFLn0iyitBL73SCuaZXe+hvu08g8d+W/KxmsVs7hLWE6hxlGmEREZzmbm/Hz2SHy
+         NzELX/+XjhDXYwEieWbyVSR9f2qX3n/7+Uf1jtE9ZC+x+OLgUUcMHGd8ejLJI95buXD1
+         oBJ1LAFHEMM3IA2U630uK+67Oi6M2eBBOPd/QUTMLpB3vlbqbgwC26ONGiOAvndg6QZf
+         KF/8cmnDzaHRC18EQpG9VCo3W/lF9Qp49cL/gbwyV4bgshDcuNPSeXS1lhj8PQ+EyV++
+         4jIw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1797579166; x=1798183966;
+        h=date:content-type:mime-version:message-id:subject:to:from:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=Vkv7pdpDL7N3mkGbHxaNs88sWEsyS1ut3dgVBSGfXsU=;
+        b=xaBgI8eNPZs7WDLE0cdXkpxnFB/SVTBK5aHTypzA5py9Acl9sqH2EzTMu7V22EC91X
+         t3oGk875L0Nv4IPUpNYWU0loUJ3R3w2YUbJpXndudwzAxUZrDJrUkSlvcJGOOnCnQq/c
+         DvXY6sXnUTPcfjWaZaKEQqj0EYHwc7xIQ92XaJRfrXGH2gNMuMbiQaEgGf/8dk5ZoxoF
+         JMvyZaxeMdkWAXONXf+kotrlXupPem62eBoLNvowLmj3cbpfEpKrlE/XeoAYzBfjVwlR
+         VBLyxoG29CC/MWT6sXAC1lanE7yBuydyTd8tlhDxQig7bppfOkJzzcU4pybCi/1XuZHe
+         dIyw==
+X-Gm-Message-State: AB4q+uECFr/8x5XGp6ZpZVX894TwcPbYAQXWy7brfPMp48zKnvuEY7tM
+	zGFalv3SyjUeMKgvt5CDTGv7uUjgIAurlPyPjG0UvqxOo098+zdeq3oL06VZ3zbWi9Y=
+X-Gm-Gg: AZFdTZfFo0+c9SDPOkOKWUrjxjZqXZRY8SNUE+2Y3OMntlnis330STpkOkqkGmEAM1A
+	ojk5EwIXRROWBQfSyGwAa0wZwUTwgpuY6yOAlePVQ+nI+6YE3RJv0UDbziMsOPHlX4tIQtqgZH1
+	7lkWdhw2JF+sgGsqnmbA+3QKoCIapIulSAy+rRQPOr0rwTlF4g6PPC68GOVDRR1dKAmYT73HMCH
+	VZhc9NWzK45ESolILNxw9YIW+hD8OJonO1wIfK62tdC9BuYY6c1l8iTkIbXkOX9OB0LauYpxBrH
+	/Pn6a8YnxKRBG5W5TIz3NRFMOhBry0wCf19VbhEhfO10eWvXxTLzsMewgXKxSDZOVgc3DgloyV4
+	gqmPWIjPhhp8rE7rvyS94iwzS3LY6Ns6e1Oc4wCOB9cgcGBUnTSoT/dFfi9h/4dczsJ7fL1dOIn
+	wADzwWTnscIUYUVVDf1toWhcwi7aFxPBq10josggfrH//3dq+5pR981ufJkrgPp9cGaW0zcFcQ9
+	z0rr9C2y2uMa48JK6h4IgJhyt6EgQYCmsjEi/Qfg0MaCyhmXLaDNWA9ez2uKeCUlVo+Vb5V+me0
+	2Uj1kheegV3E2uHgOHM1RT7CNEI2nWBgGgQ/qVP/3SKI4DZ+XyTosek46SO1sjFW3REQcNE=
+X-Received: by 2002:a05:7300:6ca1:b0:36e:b3e6:ebe7 with SMTP id 5a478bee46e88-38a84db6ea5mr1561943eec.26.1797579165796;
+        Thu, 17 Dec 2026 23:32:45 -0800 (PST)
+Return-Path: <tmenagatmenaga0@gmail.com>
+Received: from [10.252.255.39] ([2409:40f4:2109:b350:8cc:8313:de01:2b4d])
+        by smtp.gmail.com with ESMTPSA id 5a478bee46e88-38a419ca5a3sm24963046eec.4.2026.12.17.23.32.30
+        for <deepiya1504@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 17 Dec 2026 23:32:45 -0800 (PST)
+From: Weather Report <tmenagatmenaga0@gmail.com>
+To: deepiya1504@gmail.com
+Subject: Weather Report - My Location - 18 Dec 2026 13:02
+Message-ID: <179757914593.27884.7673126643004845346@weather-agent.local>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2394298149616822971=="
+Date: Fri, 18 Dec 2026 13:02:30 +0530
+
+--===============2394298149616822971==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+WEATHER REPORT
+My Location | 12.97160, 77.59460
+Observation: 2026-12-18 13:00 (Asia/Kolkata) | Scheduled delivery: on demand
+
+CURRENT CONDITIONS
+  Condition              Overcast                   Temperature        27.7 C
+  Feels like             26.4 C                     Humidity           22 %
+  Wind                   7 km/h ESE                 Gusts              25 km/h
+  Rain now               0.0 mm                     Cloud cover        100 %
+  Pressure               1016 hPa                   UV index (now)     5.5 (M=
+oderate)
+  Air quality (US AQI)   92 (Moderate)              PM2.5 / PM10       29.3 /=
+ 35.2 ug/m3
+
+NEXT 12 HOURS
+  Time   Condition                     Temp   Feels  Rain% Rain mm    Wind/Gu=
+st   UV
+  13:00  Overcast                      28.2    26.8    0 %     0.0       7 / =
+26  5.5
+  14:00  Overcast                      28.8    27.2    0 %     0.0       6 / =
+25  3.6
+  15:00  Partly cloudy                 28.9    26.6    0 %     0.0       7 / =
+23  3.6
+  16:00  Partly cloudy                 28.2    25.8    0 %     0.0       8 / =
+23  2.4
+  17:00  Clear sky                     27.0    24.8    0 %     0.0       9 / =
+24  0.8
+  18:00  Clear sky                     25.6    23.8    0 %     0.0       8 / =
+23  0.1
+  19:00  Overcast                      24.5    22.5    0 %     0.0       9 / =
+22  0.0
+  20:00  Overcast                      23.4    21.4    0 %     0.0       8 / =
+22  0.0
+  21:00  Overcast                      22.3    20.4    0 %     0.0       9 / =
+22  0.0
+  22:00  Overcast                      20.8    20.0    0 %     0.0      10 / =
+25  0.0
+  23:00  Overcast                      20.1    20.1    0 %     0.0      10 / =
+22  0.0
+  00:00  Overcast                      19.7    20.0    0 %     0.0       9 / =
+20  0.0
+
+DAILY OUTLOOK
+  Fri 18 Dec  Overcast                   min/max 17 / 29  rain 0 %    0.0 mm =
+ UV 6.8  sun 06:35 / 17:57
+  Sat 19 Dec  Fog                        min/max 18 / 29  rain 0 %    0.0 mm =
+ UV 7.3  sun 06:35 / 17:57
+  Sun 20 Dec  Overcast                   min/max 17 / 28  rain 0 %    0.0 mm =
+ UV 7.0  sun 06:36 / 17:58
+
+TOP NEWS - INDIA
+  1. AI-enabled Systems introduced by IMD to provide Hyper-Local Weather fore=
+casts: Dr Jitendra Singh (Press Information Bureau)
+  2. India Weather Update: Cold Day, Dense Fog To Persist; Isolated Rainfall =
+Expected Across India (ETV Bharat)
+
+TOP NEWS - INTERNATIONAL
+  1. El Ni=C3=B1o, Not a Clear Climate Signal, Drove Southern California's Ea=
+rly-December Deluge, WWA Finds (Nature World News)
+  2. The World=E2=80=99s Highest Peaks Are in Crisis (Sierra Club)
+
+Data: Open-Meteo (weather), Google News (headlines).
+
+--===============2394298149616822971==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head><meta charset=3D"utf-8"><meta name=3D"viewport" co=
+ntent=3D"width=3Ddevice-width,initial-scale=3D1"></head>
+<body style=3D"margin:0;padding:0;background:#f3f4f5;">
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"background:#f3f4f5;"><tr><td align=3D"center" style=3D"padding:24=
+px 10px;">
+<table role=3D"presentation" width=3D"680" cellpadding=3D"0" cellspacing=3D"0=
+" style=3D"width:100%;max-width:680px;background:#ffffff;border:1px solid #d5=
+d9dd;"><tr><td style=3D"padding:24px;">
+<div style=3D"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weig=
+ht:bold;color:#2f3337;">Weather Report</div>
+<div style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#6b=
+7280;margin-top:4px;">My Location  |  12.97160, 77.59460  |  Elevation 910 m<=
+/div>
+<div style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#6b=
+7280;margin-top:2px;">Observation: 2026-12-18 13:00 (Asia/Kolkata)  |  Schedu=
+led delivery: on demand</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"border-collapse:collapse;margin-top:18px;">
+<tr><td colspan=3D"4" style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;font-weight:bold;letter-spacing:0.4px;color:#2f3337;background:#eceff=
+1;padding:8px 10px;border:1px solid #d5d9dd;">CURRENT CONDITIONS</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:22%;">Condition</td><td style=3D"font-family:Ar=
+ial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border=
+:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:2=
+8%;">Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:le=
+ft;vertical-align:top;line-height:1.4;width:22%;">Temperature</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-align:top;line-=
+height:1.4;width:28%;">27.7 C</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:22%;">Feels like</td><td style=3D"font-family:A=
+rial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;borde=
+r:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:=
+28%;">26.4 C</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-siz=
+e:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:lef=
+t;vertical-align:top;line-height:1.4;width:22%;">Humidity</td><td style=3D"fo=
+nt-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px=
+ 10px;border:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height=
+:1.4;width:28%;">22 %</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:22%;">Wind</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:28%;">=
+7 km/h ESE</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:=
+13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;=
+vertical-align:top;line-height:1.4;width:22%;">Gusts</td><td style=3D"font-fa=
+mily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px=
+;border:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;=
+width:28%;">25 km/h</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:22%;">Rain now</td><td style=3D"font-family:Ari=
+al,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:=
+1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:28=
+%;">0.0 mm</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:=
+13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;=
+vertical-align:top;line-height:1.4;width:22%;">Cloud cover</td><td style=3D"f=
+ont-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7p=
+x 10px;border:1px solid #d5d9dd;text-align:left;vertical-align:top;line-heigh=
+t:1.4;width:28%;">100 %</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:22%;">Pressure</td><td style=3D"font-family:Ari=
+al,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:=
+1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:28=
+%;">1016 hPa</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-siz=
+e:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:lef=
+t;vertical-align:top;line-height:1.4;width:22%;">UV index (now)</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-align:top;line-=
+height:1.4;width:28%;">5.5 (Moderate)</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:22%;">Air quality (US AQI)</td><td style=3D"fon=
+t-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px =
+10px;border:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:=
+1.4;width:28%;">92 (Moderate)</td><td style=3D"font-family:Arial,Helvetica,sa=
+ns-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9=
+dd;text-align:left;vertical-align:top;line-height:1.4;width:22%;">PM2.5 / PM1=
+0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;colo=
+r:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-=
+align:top;line-height:1.4;width:28%;">29.3 / 35.2 ug/m3</td></tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"border-collapse:collapse;margin-top:18px;">
+<tr><td colspan=3D"8" style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;font-weight:bold;letter-spacing:0.4px;color:#2f3337;background:#eceff=
+1;padding:8px 10px;border:1px solid #d5d9dd;">NEXT 12 HOURS</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:9%;">Time</=
+td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#=
+2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-ali=
+gn:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:27%;">Condit=
+ion</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;co=
+lor:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;vertic=
+al-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:9%;">T=
+emp C</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;=
+color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;vert=
+ical-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:9%;"=
+>Feels C</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:9=
+%;">Rain %</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:=
+12px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right=
+;vertical-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width=
+:10%;">Rain mm</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-s=
+ize:12px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:r=
+ight;vertical-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;w=
+idth:18%;">Wind / Gust km/h</td><td style=3D"font-family:Arial,Helvetica,sans=
+-serif;font-size:12px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd=
+;text-align:right;vertical-align:top;line-height:1.4;font-weight:bold;backgro=
+und:#f6f7f8;width:9%;">UV</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">13:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;width:9%;">28.2</td><td style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;bo=
+rder:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;wi=
+dth:9%;">26.8</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10p=
+x;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.=
+4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:18%;">7 / 26</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">5.5</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">14:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;width:9%;">28.8</td><td style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;bo=
+rder:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;wi=
+dth:9%;">27.2</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10p=
+x;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.=
+4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:18%;">6 / 25</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">3.6</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">15:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Partly cloudy</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">28.9</td><td style=3D"font-=
+family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10=
+px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1=
+.4;width:9%;">26.6</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fo=
+nt-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-ali=
+gn:right;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"f=
+ont-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7p=
+x 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-heig=
+ht:1.4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-seri=
+f;font-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text=
+-align:right;vertical-align:top;line-height:1.4;width:18%;">7 / 23</td><td st=
+yle=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;pa=
+dding:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;l=
+ine-height:1.4;width:9%;">3.6</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">16:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Partly cloudy</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">28.2</td><td style=3D"font-=
+family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10=
+px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1=
+.4;width:9%;">25.8</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fo=
+nt-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-ali=
+gn:right;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"f=
+ont-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7p=
+x 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-heig=
+ht:1.4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-seri=
+f;font-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text=
+-align:right;vertical-align:top;line-height:1.4;width:18%;">8 / 23</td><td st=
+yle=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;pa=
+dding:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;l=
+ine-height:1.4;width:9%;">2.4</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">17:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Clear sky</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:1=
+3px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;=
+vertical-align:top;line-height:1.4;width:9%;">27.0</td><td style=3D"font-fami=
+ly:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;b=
+order:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;w=
+idth:9%;">24.8</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-s=
+ize:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:r=
+ight;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-=
+family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10=
+px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1=
+.4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fo=
+nt-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-ali=
+gn:right;vertical-align:top;line-height:1.4;width:18%;">9 / 24</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">0.8</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">18:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Clear sky</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:1=
+3px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;=
+vertical-align:top;line-height:1.4;width:9%;">25.6</td><td style=3D"font-fami=
+ly:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;b=
+order:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;w=
+idth:9%;">23.8</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-s=
+ize:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:r=
+ight;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-=
+family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10=
+px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1=
+.4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fo=
+nt-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-ali=
+gn:right;vertical-align:top;line-height:1.4;width:18%;">8 / 23</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">0.1</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">19:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;width:9%;">24.5</td><td style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;bo=
+rder:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;wi=
+dth:9%;">22.5</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10p=
+x;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.=
+4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:18%;">9 / 22</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">0.0</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">20:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;width:9%;">23.4</td><td style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;bo=
+rder:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;wi=
+dth:9%;">21.4</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10p=
+x;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.=
+4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:18%;">8 / 22</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">0.0</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">21:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;width:9%;">22.3</td><td style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;bo=
+rder:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;wi=
+dth:9%;">20.4</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10p=
+x;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.=
+4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:18%;">9 / 22</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">0.0</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">22:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;width:9%;">20.8</td><td style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;bo=
+rder:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;wi=
+dth:9%;">20.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10p=
+x;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.=
+4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:18%;">10 / 25</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">0.0</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">23:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;width:9%;">20.1</td><td style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;bo=
+rder:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;wi=
+dth:9%;">20.1</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10p=
+x;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.=
+4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:18%;">10 / 22</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">0.0</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:9%;">00:00</td><td style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px =
+solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:27%;">=
+Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13=
+px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;v=
+ertical-align:top;line-height:1.4;width:9%;">19.7</td><td style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;bo=
+rder:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.4;wi=
+dth:9%;">20.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;width:9%;">0 %</td><td style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10p=
+x;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1.=
+4;width:10%;">0.0</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:18%;">9 / 20</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">0.0</td></tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"border-collapse:collapse;margin-top:18px;">
+<tr><td colspan=3D"7" style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;font-weight:bold;letter-spacing:0.4px;color:#2f3337;background:#eceff=
+1;padding:8px 10px;border:1px solid #d5d9dd;">DAILY OUTLOOK</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:16%;">Day</=
+td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#=
+2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-ali=
+gn:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:26%;">Condit=
+ion</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;co=
+lor:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;vertic=
+al-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:14%;">=
+Min / Max C</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size=
+:12px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:righ=
+t;vertical-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;widt=
+h:9%;">Rain %</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:12px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:ri=
+ght;vertical-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;wi=
+dth:10%;">Rain mm</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:12px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;font-weight:bold;background:#f6f7f=
+8;width:9%;">UV max</td><td style=3D"font-family:Arial,Helvetica,sans-serif;f=
+ont-size:12px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-al=
+ign:right;vertical-align:top;line-height:1.4;font-weight:bold;background:#f6f=
+7f8;width:16%;">Sunrise / Sunset</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:16%;">Fri 18 Dec</td><td style=3D"font-family:A=
+rial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;borde=
+r:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:=
+26%;">Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-s=
+ize:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:r=
+ight;vertical-align:top;line-height:1.4;width:14%;">17 / 29</td><td style=3D"=
+font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7=
+px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-hei=
+ght:1.4;width:9%;">0 %</td><td style=3D"font-family:Arial,Helvetica,sans-seri=
+f;font-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text=
+-align:right;vertical-align:top;line-height:1.4;width:10%;">0.0</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">6.8</td><td style=3D"font-family:Arial,Helvetica,sans-=
+serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;=
+text-align:right;vertical-align:top;line-height:1.4;width:16%;">06:35 / 17:57=
+</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:16%;">Sat 19 Dec</td><td style=3D"font-family:A=
+rial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;borde=
+r:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:=
+26%;">Fog</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:1=
+3px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:right;=
+vertical-align:top;line-height:1.4;width:14%;">18 / 29</td><td style=3D"font-=
+family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10=
+px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-height:1=
+.4;width:9%;">0 %</td><td style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-alig=
+n:right;vertical-align:top;line-height:1.4;width:10%;">0.0</td><td style=3D"f=
+ont-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7p=
+x 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-heig=
+ht:1.4;width:9%;">7.3</td><td style=3D"font-family:Arial,Helvetica,sans-serif=
+;font-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-=
+align:right;vertical-align:top;line-height:1.4;width:16%;">06:35 / 17:57</td>=
+</tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:16%;">Sun 20 Dec</td><td style=3D"font-family:A=
+rial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px;borde=
+r:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;width:=
+26%;">Overcast</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-s=
+ize:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:r=
+ight;vertical-align:top;line-height:1.4;width:14%;">17 / 28</td><td style=3D"=
+font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7=
+px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line-hei=
+ght:1.4;width:9%;">0 %</td><td style=3D"font-family:Arial,Helvetica,sans-seri=
+f;font-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text=
+-align:right;vertical-align:top;line-height:1.4;width:10%;">0.0</td><td style=
+=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;paddi=
+ng:7px 10px;border:1px solid #d5d9dd;text-align:right;vertical-align:top;line=
+-height:1.4;width:9%;">7.0</td><td style=3D"font-family:Arial,Helvetica,sans-=
+serif;font-size:13px;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;=
+text-align:right;vertical-align:top;line-height:1.4;width:16%;">06:36 / 17:58=
+</td></tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"border-collapse:collapse;margin-top:18px;">
+<tr><td colspan=3D"2" style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;font-weight:bold;letter-spacing:0.4px;color:#2f3337;background:#eceff=
+1;padding:8px 10px;border:1px solid #d5d9dd;">TOP NEWS - INDIA</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:80%;">Headl=
+ine</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;co=
+lor:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertica=
+l-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:20%;">S=
+ource</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:80%;">AI-enabled Systems introduced by IMD to p=
+rovide Hyper-Local Weather forecasts: Dr Jitendra Singh</td><td style=3D"font=
+-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 1=
+0px;border:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1=
+.4;width:20%;">Press Information Bureau</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:80%;">India Weather Update: Cold Day, Dense Fog=
+ To Persist; Isolated Rainfall Expected Across India</td><td style=3D"font-fa=
+mily:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;padding:7px 10px=
+;border:1px solid #d5d9dd;text-align:left;vertical-align:top;line-height:1.4;=
+width:20%;">ETV Bharat</td></tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"border-collapse:collapse;margin-top:18px;">
+<tr><td colspan=3D"2" style=3D"font-family:Arial,Helvetica,sans-serif;font-si=
+ze:13px;font-weight:bold;letter-spacing:0.4px;color:#2f3337;background:#eceff=
+1;padding:8px 10px;border:1px solid #d5d9dd;">TOP NEWS - INTERNATIONAL</td></=
+tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:80%;">Headl=
+ine</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:12px;co=
+lor:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertica=
+l-align:top;line-height:1.4;font-weight:bold;background:#f6f7f8;width:20%;">S=
+ource</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:80%;">El Ni=C3=B1o, Not a Clear Climate Signal,=
+ Drove Southern California&#x27;s Early-December Deluge, WWA Finds</td><td st=
+yle=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#2f3337;pa=
+dding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-align:top;li=
+ne-height:1.4;width:20%;">Nature World News</td></tr>
+<tr><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:=
+#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vertical-al=
+ign:top;line-height:1.4;width:80%;">The World=E2=80=99s Highest Peaks Are in =
+Crisis</td><td style=3D"font-family:Arial,Helvetica,sans-serif;font-size:13px=
+;color:#2f3337;padding:7px 10px;border:1px solid #d5d9dd;text-align:left;vert=
+ical-align:top;line-height:1.4;width:20%;">Sierra Club</td></tr>
+</table>
+<div style=3D"font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#6b=
+7280;margin-top:20px;border-top:1px solid #d5d9dd;padding-top:10px;line-heigh=
+t:1.5;">Data: Open-Meteo (weather and air quality) and Google News (headlines=
+) for the given coordinates.</div>
+</td></tr></table></td></tr></table></body></html>
+
+--===============2394298149616822971==--
